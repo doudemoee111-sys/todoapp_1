@@ -1,5 +1,5 @@
 V2
-META|generated_at|2026-12-04T14:42:20Z
+META|generated_at|2026-12-04T19:05:15Z
 META|symbol|XAUUSD
 INFO|nyclose|broker|Axiory
 INFO|nyclose|session|2026-12-04
@@ -49,8 +49,8 @@ INFO|utc|session_jst|12/04 09:00 - 12/05 09:00 JST
 INFO|utc|prev_close|3728.12
 INFO|utc|sigma|98.84
 INFO|utc|atr14|106.22
-INFO|utc|elapsed_hours|14
-INFO|utc|data_end_jst|12/04 23:00
+INFO|utc|elapsed_hours|19
+INFO|utc|data_end_jst|12/05 04:00
 INFO|utc|range_median|89.91
 LEVEL|utc|box_high|50|50% HIGH|3800.09
 LEVEL|utc|box_low|50|50% LOW|3659.83
@@ -72,16 +72,16 @@ LEVEL|utc|pivot|0|R3|3931.86
 LEVEL|utc|pivot|0|S3|3510.84
 LEVEL|utc|swing_high|0|20D HIGH|4148.58
 LEVEL|utc|swing_low|0|20D LOW|3426.41
-INFO|utc|realized_high|3754.08
+INFO|utc|realized_high|3773.14
 INFO|utc|realized_low|3630.49
-INFO|utc|realized_range|123.59
-INFO|utc|p_high_set|57.7
-INFO|utc|p_low_set|62.3
-LEVEL|utc|cond_high|50|COND 50% HIGH|3768.54
-LEVEL|utc|cond_low|50|COND 50% LOW|3618.91
-LEVEL|utc|cond_high|70|COND 70% HIGH|3781.83
-LEVEL|utc|cond_low|70|COND 70% LOW|3603.64
-LEVEL|utc|cond_high|80|COND 80% HIGH|3793.78
-LEVEL|utc|cond_low|80|COND 80% LOW|3590.24
-LEVEL|utc|cond_high|90|COND 90% HIGH|3815.28
-LEVEL|utc|cond_low|90|COND 90% LOW|3572.33
+INFO|utc|realized_range|142.66
+INFO|utc|p_high_set|84.0
+INFO|utc|p_low_set|88.3
+LEVEL|utc|cond_high|50|COND 50% HIGH|3773.14
+LEVEL|utc|cond_low|50|COND 50% LOW|3630.49
+LEVEL|utc|cond_high|70|COND 70% HIGH|3773.14
+LEVEL|utc|cond_low|70|COND 70% LOW|3630.49
+LEVEL|utc|cond_high|80|COND 80% HIGH|3779.51
+LEVEL|utc|cond_low|80|COND 80% LOW|3627.85
+LEVEL|utc|cond_high|90|COND 90% HIGH|3790.43
+LEVEL|utc|cond_low|90|COND 90% LOW|3618.07
