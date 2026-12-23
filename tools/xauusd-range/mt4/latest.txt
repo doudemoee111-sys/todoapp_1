@@ -1,87 +1,87 @@
 V2
-META|generated_at|2026-12-22T20:04:07Z
+META|generated_at|2026-12-23T03:03:54Z
 META|symbol|XAUUSD
 INFO|nyclose|broker|Axiory
-INFO|nyclose|session|2026-12-22
-INFO|nyclose|session_jst|12/22 07:00 - 12/23 07:00 JST
-INFO|nyclose|prev_close|3617.09
-INFO|nyclose|sigma|98.12
-INFO|nyclose|atr14|99.03
-INFO|nyclose|elapsed_hours|19
-INFO|nyclose|data_end_jst|12/23 02:00
-INFO|nyclose|range_median|89.65
-LEVEL|nyclose|box_high|50|50% HIGH|3689.88
-LEVEL|nyclose|box_low|50|50% LOW|3552.04
-LEVEL|nyclose|box_high|70|70% HIGH|3710.82
-LEVEL|nyclose|box_low|70|70% LOW|3530.22
-LEVEL|nyclose|box_high|80|80% HIGH|3729.77
-LEVEL|nyclose|box_low|80|80% LOW|3509.45
-LEVEL|nyclose|box_high|90|90% HIGH|3756.45
-LEVEL|nyclose|box_low|90|90% LOW|3479.25
-LEVEL|nyclose|prev_high|0|PREV HIGH|3689.98
-LEVEL|nyclose|prev_low|0|PREV LOW|3612.07
-LEVEL|nyclose|prev_close|0|PREV CLOSE|3617.09
-LEVEL|nyclose|pivot|0|PIVOT|3639.72
-LEVEL|nyclose|pivot|0|R1|3667.36
-LEVEL|nyclose|pivot|0|S1|3589.45
-LEVEL|nyclose|pivot|0|R2|3717.62
-LEVEL|nyclose|pivot|0|S2|3561.81
-LEVEL|nyclose|pivot|0|R3|3745.26
-LEVEL|nyclose|pivot|0|S3|3511.55
+INFO|nyclose|session|2026-12-23
+INFO|nyclose|session_jst|12/23 07:00 - 12/24 07:00 JST
+INFO|nyclose|prev_close|3598.74
+INFO|nyclose|sigma|96.89
+INFO|nyclose|atr14|96.38
+INFO|nyclose|elapsed_hours|4
+INFO|nyclose|data_end_jst|12/23 11:00
+INFO|nyclose|range_median|88.51
+LEVEL|nyclose|box_high|50|50% HIGH|3670.60
+LEVEL|nyclose|box_low|50|50% LOW|3534.53
+LEVEL|nyclose|box_high|70|70% HIGH|3691.28
+LEVEL|nyclose|box_low|70|70% LOW|3512.95
+LEVEL|nyclose|box_high|80|80% HIGH|3709.95
+LEVEL|nyclose|box_low|80|80% LOW|3492.62
+LEVEL|nyclose|box_high|90|90% HIGH|3736.35
+LEVEL|nyclose|box_low|90|90% LOW|3462.62
+LEVEL|nyclose|prev_high|0|PREV HIGH|3629.74
+LEVEL|nyclose|prev_low|0|PREV LOW|3567.70
+LEVEL|nyclose|prev_close|0|PREV CLOSE|3598.74
+LEVEL|nyclose|pivot|0|PIVOT|3598.72
+LEVEL|nyclose|pivot|0|R1|3629.75
+LEVEL|nyclose|pivot|0|S1|3567.71
+LEVEL|nyclose|pivot|0|R2|3660.76
+LEVEL|nyclose|pivot|0|S2|3536.68
+LEVEL|nyclose|pivot|0|R3|3691.79
+LEVEL|nyclose|pivot|0|S3|3505.67
 LEVEL|nyclose|swing_high|0|20D HIGH|3854.09
 LEVEL|nyclose|swing_low|0|20D LOW|3426.41
-INFO|nyclose|realized_high|3629.74
-INFO|nyclose|realized_low|3567.70
-INFO|nyclose|realized_range|62.04
-INFO|nyclose|p_high_set|79.4
-INFO|nyclose|p_low_set|80.7
-LEVEL|nyclose|cond_high|50|COND 50% HIGH|3629.74
-LEVEL|nyclose|cond_low|50|COND 50% LOW|3567.70
-LEVEL|nyclose|cond_high|70|COND 70% HIGH|3632.90
-LEVEL|nyclose|cond_low|70|COND 70% LOW|3564.80
-LEVEL|nyclose|cond_high|80|COND 80% HIGH|3639.48
-LEVEL|nyclose|cond_low|80|COND 80% LOW|3558.55
-LEVEL|nyclose|cond_high|90|COND 90% HIGH|3649.19
-LEVEL|nyclose|cond_low|90|COND 90% LOW|3547.90
+INFO|nyclose|realized_high|3610.02
+INFO|nyclose|realized_low|3593.47
+INFO|nyclose|realized_range|16.55
+INFO|nyclose|p_high_set|24.6
+INFO|nyclose|p_low_set|26.4
+LEVEL|nyclose|cond_high|50|COND 50% HIGH|3656.56
+LEVEL|nyclose|cond_low|50|COND 50% LOW|3546.41
+LEVEL|nyclose|cond_high|70|COND 70% HIGH|3674.59
+LEVEL|nyclose|cond_low|70|COND 70% LOW|3527.72
+LEVEL|nyclose|cond_high|80|COND 80% HIGH|3689.82
+LEVEL|nyclose|cond_low|80|COND 80% LOW|3511.70
+LEVEL|nyclose|cond_high|90|COND 90% HIGH|3712.45
+LEVEL|nyclose|cond_low|90|COND 90% LOW|3486.50
 INFO|utc|broker|Exness
-INFO|utc|session|2026-12-22
-INFO|utc|session_jst|12/22 09:00 - 12/23 09:00 JST
-INFO|utc|prev_close|3624.11
-INFO|utc|sigma|98.00
-INFO|utc|atr14|99.19
-INFO|utc|elapsed_hours|20
-INFO|utc|data_end_jst|12/23 05:00
-INFO|utc|range_median|89.11
-LEVEL|utc|box_high|50|50% HIGH|3695.32
-LEVEL|utc|box_low|50|50% LOW|3556.16
-LEVEL|utc|box_high|70|70% HIGH|3715.93
-LEVEL|utc|box_low|70|70% LOW|3534.22
-LEVEL|utc|box_high|80|80% HIGH|3732.28
-LEVEL|utc|box_low|80|80% LOW|3512.49
-LEVEL|utc|box_high|90|90% HIGH|3765.89
-LEVEL|utc|box_low|90|90% LOW|3484.08
-LEVEL|utc|prev_high|0|PREV HIGH|3689.98
-LEVEL|utc|prev_low|0|PREV LOW|3612.07
-LEVEL|utc|prev_close|0|PREV CLOSE|3624.11
-LEVEL|utc|pivot|0|PIVOT|3642.05
-LEVEL|utc|pivot|0|R1|3672.03
-LEVEL|utc|pivot|0|S1|3594.13
-LEVEL|utc|pivot|0|R2|3719.96
-LEVEL|utc|pivot|0|S2|3564.15
-LEVEL|utc|pivot|0|R3|3749.94
-LEVEL|utc|pivot|0|S3|3516.22
+INFO|utc|session|2026-12-23
+INFO|utc|session_jst|12/23 09:00 - 12/24 09:00 JST
+INFO|utc|prev_close|3605.96
+INFO|utc|sigma|96.70
+INFO|utc|atr14|96.38
+INFO|utc|elapsed_hours|2
+INFO|utc|data_end_jst|12/23 11:00
+INFO|utc|range_median|87.88
+LEVEL|utc|box_high|50|50% HIGH|3676.20
+LEVEL|utc|box_low|50|50% LOW|3539.00
+LEVEL|utc|box_high|70|70% HIGH|3696.56
+LEVEL|utc|box_low|70|70% LOW|3517.32
+LEVEL|utc|box_high|80|80% HIGH|3712.47
+LEVEL|utc|box_low|80|80% LOW|3496.24
+LEVEL|utc|box_high|90|90% HIGH|3745.86
+LEVEL|utc|box_low|90|90% LOW|3467.79
+LEVEL|utc|prev_high|0|PREV HIGH|3627.56
+LEVEL|utc|prev_low|0|PREV LOW|3567.70
+LEVEL|utc|prev_close|0|PREV CLOSE|3605.96
+LEVEL|utc|pivot|0|PIVOT|3600.40
+LEVEL|utc|pivot|0|R1|3633.11
+LEVEL|utc|pivot|0|S1|3573.25
+LEVEL|utc|pivot|0|R2|3660.26
+LEVEL|utc|pivot|0|S2|3540.54
+LEVEL|utc|pivot|0|R3|3692.97
+LEVEL|utc|pivot|0|S3|3513.39
 LEVEL|utc|swing_high|0|20D HIGH|3854.09
 LEVEL|utc|swing_low|0|20D LOW|3426.41
-INFO|utc|realized_high|3627.56
-INFO|utc|realized_low|3567.70
-INFO|utc|realized_range|59.86
-INFO|utc|p_high_set|86.7
-INFO|utc|p_low_set|92.4
-LEVEL|utc|cond_high|50|COND 50% HIGH|3627.56
-LEVEL|utc|cond_low|50|COND 50% LOW|3567.70
-LEVEL|utc|cond_high|70|COND 70% HIGH|3627.56
-LEVEL|utc|cond_low|70|COND 70% LOW|3567.70
-LEVEL|utc|cond_high|80|COND 80% HIGH|3628.09
-LEVEL|utc|cond_low|80|COND 80% LOW|3567.70
-LEVEL|utc|cond_high|90|COND 90% HIGH|3640.66
-LEVEL|utc|cond_low|90|COND 90% LOW|3562.73
+INFO|utc|realized_high|3610.02
+INFO|utc|realized_low|3593.47
+INFO|utc|realized_range|16.55
+INFO|utc|p_high_set|21.3
+INFO|utc|p_low_set|24.2
+LEVEL|utc|cond_high|50|COND 50% HIGH|3661.38
+LEVEL|utc|cond_low|50|COND 50% LOW|3542.31
+LEVEL|utc|cond_high|70|COND 70% HIGH|3679.27
+LEVEL|utc|cond_low|70|COND 70% LOW|3523.32
+LEVEL|utc|cond_high|80|COND 80% HIGH|3694.26
+LEVEL|utc|cond_low|80|COND 80% LOW|3505.29
+LEVEL|utc|cond_high|90|COND 90% HIGH|3719.27
+LEVEL|utc|cond_low|90|COND 90% LOW|3475.83
