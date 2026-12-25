@@ -1,5 +1,5 @@
 V2
-META|generated_at|2026-12-25T17:24:38Z
+META|generated_at|2026-12-25T19:42:54Z
 META|symbol|XAUUSD
 INFO|nyclose|broker|Axiory
 INFO|nyclose|session|2026-12-25
